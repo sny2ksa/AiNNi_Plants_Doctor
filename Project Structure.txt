@@ -1,0 +1,15 @@
+plant_disease_app/
+├── app.py                 # Main application entry point
+├── main_window.py         # Main window with tabs
+├── settings_tab.py        # Settings tab
+├── about_tab.py           # About tab
+├── model_manager.py       # Model loading and inference
+├── language_manager.py    # Multi-language support
+├── voice_guide.py         # Voice guidance
+├── resources.py           # Resources and icons
+├── requirements.txt       # Dependencies
+├── install.py            # Installation and verification script
+└── languages/
+    ├── en.json           # English translations
+    ├── ur.json           # Urdu translations
+    └── ar.json           # Arabic translations

@@ -1,0 +1,56 @@
+{
+  "Apple_black_spot": {
+    "description": "Apple black spot (Apple scab) is a fungal disease caused by Venturia inaequalis. It is one of the most serious diseases of apples worldwide.",
+    "symptoms": "Olive-green to black spots on leaves and fruit. Leaves become distorted and drop prematurely. Fruit develops dark, corky lesions.",
+    "remedies": "Apply fungicides containing captan, myclobutanil, or sulfur. Remove and destroy fallen leaves. Prune to improve air circulation.",
+    "prevention": "Plant resistant varieties. Apply preventative fungicides in spring. Remove leaf litter in fall. Practice good orchard sanitation."
+  },
+  "tomato_early_blight": {
+    "description": "Early blight is a fungal disease caused by Alternaria solani that affects tomatoes and other Solanaceous crops.",
+    "symptoms": "Dark concentric rings on lower leaves that form a target pattern. Lesions may coalesce causing leaf yellowing and death.",
+    "remedies": "Apply fungicides containing chlorothalonil or mancozeb. Remove infected leaves. Improve air circulation.",
+    "prevention": "Use resistant varieties. Practice crop rotation. Mulch to prevent soil splashing."
+  },
+  "tomato_late_blight": {
+    "description": "Late blight is a devastating disease caused by Phytophthora infestans that affects tomatoes and potatoes.",
+    "symptoms": "Water-soaked lesions on leaves that turn dark brown. White fungal growth on leaf undersides. Fruit develops firm brown spots.",
+    "remedies": "Apply fungicides containing copper or mancozeb. Remove infected plants immediately. Avoid overhead watering.",
+    "prevention": "Use resistant varieties. Monitor weather conditions. Apply preventative fungicides during favorable conditions."
+  },
+  "tomato_leaf_mold": {
+    "description": "Leaf mold is caused by the fungus Passalora fulva and is common in greenhouse tomatoes.",
+    "symptoms": "Yellow spots on upper leaf surfaces with gray to olive-green mold on lower surfaces. Severe infection causes leaf death.",
+    "remedies": "Improve air circulation. Reduce humidity. Apply fungicides containing chlorothalonil or mancozeb.",
+    "prevention": "Maintain proper greenhouse ventilation. Reduce humidity. Use resistant varieties."
+  },
+  "tomato_bacterial_spot": {
+    "description": "Bacterial spot is caused by Xanthomonas species and affects tomatoes, peppers, and other plants.",
+    "symptoms": "Dark, water-soaked spots on leaves that turn brown. Lesions may have yellow halos. Fruit develops dark spots.",
+    "remedies": "Apply copper-based bactericides. Remove infected plants. Avoid overhead watering.",
+    "prevention": "Use disease-free seeds. Practice crop rotation. Avoid working with wet plants."
+  },
+  "tomato_leaf_curl": {
+    "description": "Tomato leaf curl is often caused by viral infections or environmental stress.",
+    "symptoms": "Leaves curl upward and inward. Plants may be stunted. Yellowing of leaves.",
+    "remedies": "Remove infected plants. Control insect vectors. Ensure proper nutrition and watering.",
+    "prevention": "Use virus-resistant varieties. Control whitefly populations. Maintain plant health."
+  },
+  "Grape_Powdery_mildew": {
+    "description": "Powdery mildew is a fungal disease caused by Erysiphe necator that affects grapes worldwide.",
+    "symptoms": "White powdery growth on leaves, shoots, and fruit. Leaves may become distorted. Infected fruit may split.",
+    "remedies": "Apply sulfur or fungicides containing myclobutanil. Improve air circulation. Remove infected plant parts.",
+    "prevention": "Use resistant varieties. Apply preventative sprays. Maintain proper vine spacing and pruning."
+  },
+  "Grape_Black_rot": {
+    "description": "Black rot is a fungal disease caused by Guignardia bidwellii that affects grapes and other Vitis species.",
+    "symptoms": "Circular brown spots on leaves with black borders. Infected fruit becomes dark, shriveled, and mummified.",
+    "remedies": "Apply fungicides containing myclobutanil or mancozeb. Remove infected fruit. Improve air circulation.",
+    "prevention": "Use resistant varieties. Maintain proper vine spacing. Remove infected plant material."
+  },
+  "Corn_gray_leaf_spot": {
+    "description": "Gray leaf spot is caused by the fungus Cercospora zeae-maydis and is a serious disease of corn.",
+    "symptoms": "Rectangular gray lesions on leaves that are limited by veins. Lesions may coalesce causing significant leaf damage.",
+    "remedies": "Apply fungicides containing strobilurin or triazole. Use resistant hybrids. Practice crop rotation.",
+    "prevention": "Plant resistant varieties. Reduce tillage to minimize residue. Apply preventative fungicides."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "language": "en",
+  "theme": "light",
+  "model_path": "C:/Users/DEV/Desktop/AiNNi Plants Doctor/models/complete_model.pth",
+  "confidence": 0.5,
+  "voice_guidance": true
+}

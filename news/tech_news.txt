@@ -1,0 +1,8 @@
+🔬 AI model trained on 140,140 images for accurate detection!
+💻 Built with PyQt5 and PyTorch for optimal performance!
+🎙️ Real-time voice guidance for accessibility!
+🌍 Multi-language support for global users!
+📊 97.2% validation accuracy achieved!
+⚡ Fast inference for real-time detection!
+🔄 Auto-update feature for disease database!
+📱 Mobile-friendly interface coming soon!

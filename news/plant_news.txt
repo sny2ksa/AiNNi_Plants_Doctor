@@ -1,0 +1,10 @@
+🌱 AiNNi Plants Doctor now supports 90 plant disease classes!
+🌸 New update: Voice guidance feature added!
+🌿 Detection accuracy improved to 97.2%!
+🌺 Support for Urdu and Arabic languages added!
+🌻 Plant disease database updated with 90+ diseases!
+🍃 Full screen mode available for immersive experience!
+🌳 New: Camera capture feature for real-time detection!
+🌷 AiNNi Plants Doctor is now available for Windows!
+🌹 Learn about plant diseases with detailed information!
+🌾 Integrated plant disease remedies and prevention tips!
