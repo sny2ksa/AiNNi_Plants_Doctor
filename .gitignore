@@ -1,6 +1,40 @@
-venv/ 
-__pycache__/ 
-*.pyc 
-*.pyo 
-*.pyd 
-*.pyc 
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# ML model files
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.h5
+*.safetensors
+*.pkl
+*.joblib
+
+# Training data / outputs
+data/
+datasets/
+checkpoints/
+runs/
+wandb/
+.ipynb_checkpoints/
